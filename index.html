@@ -1,519 +1,349 @@
-<!DOCTYPE html>
-<html lang="zh">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-	<meta charset="utf-8">
-	<title>Yiying Tech（溢盈科技有限公司）</title>
-	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="keywords" content="">
-	<meta name="description" content="">
-	<link rel="icon" type="image/png" href="images/favicon.png">
-	<link rel="stylesheet" href="css/bootstrap.min.css">
-	<link rel="stylesheet" href="css/font-awesome.min.css">
-	<link rel="stylesheet" href="css/animate.min.css">
-	<link rel="stylesheet" href="css/et-line-font.css">
-	<link rel="stylesheet" href="css/nivo-lightbox.css">
-	<link rel="stylesheet" href="css/nivo_themes/default/default.css">
-	<link rel="stylesheet" href="css/style.css">
-	<link href='https://fonts.googleapis.com/css?family=Roboto:400,300,500' rel='stylesheet' type='text/css'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#041123">
+  <title>溢盈科技 | 精密电流源、锁相放大器与原子气室检测仪</title>
+  <meta name="description" content="溢盈科技有限公司为科研、工业检测与高端制造提供精密电流源、锁相放大器和原子气室检测仪。查看产品参数、下载使用说明书，咨询电路模块定制与技术支持。">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="js/home.js" defer></script>
 </head>
-<body data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
-
-<!-- preloader section -->
-<div class="preloader">
-	<div class="sk-spinner sk-spinner-circle">
-       <div class="sk-circle1 sk-circle"></div>
-       <div class="sk-circle2 sk-circle"></div>
-       <div class="sk-circle3 sk-circle"></div>
-       <div class="sk-circle4 sk-circle"></div>
-       <div class="sk-circle5 sk-circle"></div>
-       <div class="sk-circle6 sk-circle"></div>
-       <div class="sk-circle7 sk-circle"></div>
-       <div class="sk-circle8 sk-circle"></div>
-       <div class="sk-circle9 sk-circle"></div>
-       <div class="sk-circle10 sk-circle"></div>
-       <div class="sk-circle11 sk-circle"></div>
-       <div class="sk-circle12 sk-circle"></div>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="brand" viewBox="0 0 58 42">
+      <path fill="#49ceff" d="M0 3h11l8 15-6 9zM20 3h11l8 15-6 9z"/>
+      <path fill="currentColor" d="M32 3h11L17 40H6zM52 3h6L37 40H26z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7 3H4a2 2 0 0 0-2 2c.7 9.3 7.7 16.3 17 17a2 2 0 0 0 2-2v-3l-5-2.5-2.2 2.3a16 16 0 0 1-6.6-6.6L9.5 8z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+  <a href="#product" class="skip">跳到产品中心</a>
+  <header class="header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#home" aria-label="溢盈科技首页">
+        <svg aria-hidden="true"><use href="#brand"/></svg>
+        <span>溢盈科技<small lang="en">YIYING TECH</small></span>
+      </a>
+      <nav id="navigation" aria-label="主导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#product">产品中心</a>
+        <a href="#work">技术服务</a>
+        <a href="#about">关于溢盈</a>
+        <a href="#portfolio">溢盈印象</a>
+        <a href="#cooperation">合作伙伴</a>
+      </nav>
+      <a class="contact-link" href="#contact">联系我们<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      <button class="menu" type="button" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
     </div>
-</div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="headline">
+      <picture class="hero-art">
+        <source media="(max-width: 700px)" srcset="images/optical-bench-1280.webp">
+        <img fetchpriority="high" src="images/optical-bench.webp" alt="" width="2022" height="778">
+      </picture>
+      <div class="wrap hero-body">
+        <div class="eyebrow" lang="en">Yiying Technologies</div>
+        <h1 id="headline">专注精准测量<br>引领<span>量子创新</span></h1>
+        <p>为科研与工业检测提供<span>精密测量仪器及定制化解决方案</span></p>
+        <div class="actions">
+          <a class="btn primary" href="#product">探索产品<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="btn outline" href="#about">了解溢盈<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+      </div>
+      <div class="wrap hero-bottom">
+        <a class="scroll-cue" href="#product" aria-label="向下滚动至产品中心">
+          <span class="mouse" aria-hidden="true"></span><span lang="en">Scroll</span>
+        </a>
+      </div>
+    </section>
 
-<!-- navigation section -->
-<section class="navbar navbar-fixed-top custom-navbar" role="navigation">
-	<div class="container">
-		<div class="navbar-header">
-			<button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-				<span class="icon icon-bar"></span>
-				<span class="icon icon-bar"></span>
-				<span class="icon icon-bar"></span>
-			</button>
-			<a href="#" class="navbar-brand">Yiying Tech</a>
-		</div>
-		<div class="collapse navbar-collapse">
-			<ul class="nav navbar-nav navbar-right">
-				<li><a href="#home" class="smoothScroll">主页</a></li>
-				<li><a href="#work" class="smoothScroll">相关服务</a></li>
-				<li><a href="#about" class="smoothScroll">关于溢盈</a></li>
-				<li><a href="#product" class="smoothScroll">产品介绍</a></li>
-				<li><a href="#portfolio" class="smoothScroll">溢盈印象</a></li>
-				<li><a href="#cooperation" class="smoothScroll">合作伙伴</a></li>
-				<li><a href="#contact" class="smoothScroll">联系我们</a></li>
-			</ul>
-		</div>
-	</div>
-</section>
+    <section class="wrap section products" id="product" aria-labelledby="product-title">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" lang="en">Products</span>
+          <h2 id="product-title">产品中心</h2>
+        </div>
+        <div class="filters" role="group" aria-label="按产品类型筛选" data-list="catalog">
+          <button aria-pressed="true" data-filter="all">全部</button>
+          <button aria-pressed="false" data-filter="current">精密电流源</button>
+          <button aria-pressed="false" data-filter="lockin">锁相放大器</button>
+          <button aria-pressed="false" data-filter="atom">原子气室检测仪</button>
+        </div>
+      </div>
+      <div id="catalog" class="catalog">
+        <article class="product yy40" data-type="current">
+          <button class="product-open" aria-haspopup="dialog" aria-controls="yy40" aria-label="查看YY-40 精密电流源的技术参数">
+            <span class="instrument"><img src="images/YY-40.png" alt=""></span>
+            <span class="product-copy">
+              <strong>YY-40 精密电流源</strong>
+              <span>±40 mA 输出范围</span>
+            </span>
+            <span class="open-icon"><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+          </button>
+          <dialog class="specs" id="yy40" aria-labelledby="yy40-title">
+            <button class="dismiss" aria-label="关闭参数"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+            <div class="instrument"><img loading="lazy" src="images/YY-40.png" alt="YY-40 精密电流源实物图"></div>
+            <div class="data">
+              <span class="eyebrow" lang="en">Specifications</span>
+              <h3 id="yy40-title">YY-40 精密电流源</h3>
+              <dl>
+                <div><dt>输出范围</dt><dd>±40 mA</dd></div>
+                <div><dt>噪声</dt><dd>240 pA/√Hz</dd></div>
+                <div><dt>电流漂移</dt><dd>&lt; 10 ppm/℃</dd></div>
+                <div><dt>分辨率</dt><dd>1 μA</dd></div>
+              </dl>
+              <div class="actions">
+                <a class="btn primary" href="instructions/YY-40电流源使用说明.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>说明书 PDF</a>
+                <a class="btn secondary" href="https://www.bilibili.com/video/BV1583HzaEVm/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>产品视频</a>
+                <a class="text-link" href="#contact">咨询产品<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              </div>
+            </div>
+          </dialog>
+        </article>
+        <article class="product yy1000" data-type="current">
+          <button class="product-open" aria-haspopup="dialog" aria-controls="yy1000" aria-label="查看YY-1000 精密电流源的技术参数">
+            <span class="instrument"><img src="images/YY-1000.png" alt=""></span>
+            <span class="product-copy">
+              <strong>YY-1000 精密电流源</strong>
+              <span>0 – 1000 mA 输出范围</span>
+            </span>
+            <span class="open-icon"><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+          </button>
+          <dialog class="specs" id="yy1000" aria-labelledby="yy1000-title">
+            <button class="dismiss" aria-label="关闭参数"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+            <div class="instrument"><img loading="lazy" src="images/YY-1000.png" alt="YY-1000 精密电流源实物图"></div>
+            <div class="data">
+              <span class="eyebrow" lang="en">Specifications</span>
+              <h3 id="yy1000-title">YY-1000 精密电流源</h3>
+              <dl>
+                <div><dt>输出范围</dt><dd>0 – 1000 mA</dd></div>
+                <div><dt>噪声</dt><dd>1 nA/√Hz</dd></div>
+                <div><dt>电流漂移</dt><dd>&lt; 25 ppm/℃</dd></div>
+                <div><dt>分辨率</dt><dd>30 μA</dd></div>
+              </dl>
+              <div class="actions">
+                <a class="btn primary" href="instructions/YY-1000电流源使用说明.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>说明书 PDF</a>
+                <a class="btn secondary" href="https://www.bilibili.com/video/BV1e83HzaEAq/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>产品视频</a>
+                <a class="text-link" href="#contact">咨询产品<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              </div>
+            </div>
+          </dialog>
+        </article>
+        <article class="product lia" data-type="lockin">
+          <button class="product-open" aria-haspopup="dialog" aria-controls="lia" aria-label="查看锁相放大器的技术参数">
+            <span class="instrument"><img src="images/lockin-amp.jpg" alt=""></span>
+            <span class="product-copy">
+              <strong>锁相放大器</strong>
+              <span>24 通道 · 24 bit 模拟输入</span>
+            </span>
+            <span class="open-icon"><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+          </button>
+          <dialog class="specs" id="lia" aria-labelledby="lia-title">
+            <button class="dismiss" aria-label="关闭参数"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+            <div class="instrument"><img loading="lazy" src="images/lockin-amp.jpg" alt="锁相放大器实物图"></div>
+            <div class="data">
+              <span class="eyebrow" lang="en">Specifications</span>
+              <h3 id="lia-title">锁相放大器</h3>
+              <dl>
+                <div><dt>模拟输入</dt><dd>24 通道，24 bit</dd></div>
+                <div><dt>模拟输出</dt><dd>X/R、Y</dd></div>
+                <div><dt>参考信号</dt><dd>内部或外部</dd></div>
+                <div><dt>电压范围</dt><dd>±1.3 V</dd></div>
+                <div><dt>输入噪声</dt><dd>50 nV/√Hz</dd></div>
+                <div><dt>带宽</dt><dd>96 kHz</dd></div>
+              </dl>
+              <div class="actions">
+                <a class="btn primary" href="instructions/LIA使用说明.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>说明书 PDF</a>
+                <a class="text-link" href="#contact">咨询产品<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              </div>
+            </div>
+          </dialog>
+        </article>
+        <article class="product avd" data-type="atom">
+          <button class="product-open" aria-haspopup="dialog" aria-controls="avd" aria-label="查看原子气室检测仪的技术参数">
+            <span class="instrument"><img src="images/YY-AVD.jpg" alt=""></span>
+            <span class="product-copy">
+              <strong>原子气室检测仪</strong>
+              <span>适用于钾、铷、铯气室</span>
+            </span>
+            <span class="open-icon"><svg class="icon" aria-hidden="true"><use href="#external"/></svg></span>
+          </button>
+          <dialog class="specs" id="avd" aria-labelledby="avd-title">
+            <button class="dismiss" aria-label="关闭参数"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+            <div class="instrument"><img loading="lazy" src="images/YY-AVD.jpg" alt="原子气室检测仪实物图"></div>
+            <div class="data">
+              <span class="eyebrow" lang="en">Specifications</span>
+              <h3 id="avd-title">原子气室检测仪</h3>
+              <dl>
+                <div><dt>原子种类</dt><dd>钾、铷、铯</dd></div>
+                <div><dt>开机预热时间</dt><dd>&lt; 5 min</dd></div>
+                <div><dt>气室温控范围</dt><dd>40 – 100 ℃</dd></div>
+                <div><dt>单个气室检测时间</dt><dd>&lt; 1 min</dd></div>
+                <div><dt>加热模式</dt><dd>外部加热</dd></div>
+                <div><dt>接口类型</dt><dd>USB</dd></div>
+                <div><dt>软件支持</dt><dd>提供分析界面</dd></div>
+              </dl>
+              <div class="actions">
+                <a class="btn primary" href="#contact">咨询产品<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              </div>
+            </div>
+          </dialog>
+        </article>
+      </div>
+    </section>
 
-<!-- home section -->
-<section id="home">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12">
-				<h3>专注精准测量/引领量子创新</h3>
-				<h1>Yiying Technologies GmbH</h1>
-				<hr>
-				<a href="#work" class="smoothScroll btn btn-danger">相关服务</a>
-				<a href="#contact" class="smoothScroll btn btn-default">联系我们</a>
-			</div>
-		</div>
-	</div>		
-</section>
+    <section class="services" id="work" aria-labelledby="service-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" lang="en">Services</span>
+            <h2 id="service-title">技术服务</h2>
+          </div>
+          <a class="text-link" href="#contact">咨询技术方案<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="service-list">
+          <div>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="7" width="40" height="29" rx="4"/><path d="M15 42h18m-14-6v6m10-6v6"/>
+              <path class="highlight" d="M10 22h6l4-9 7 17 4-8h7"/>
+            </svg>
+            <h3>仪器选型与供应</h3>
+            <p>根据实验需要的电流范围、噪声水平和通道数，协助选配精密电流源、锁相放大器等仪器。</p>
+          </div>
+          <div>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="10" y="10" width="28" height="28" rx="3"/><rect class="highlight" x="17" y="17" width="14" height="14" rx="1"/>
+              <path d="M16 4v6m8-6v6m8-6v6m-16 28v6m8-6v6m8-6v6M4 16h6m-6 8h6m-6 8h6m28-16h6m-6 8h6m-6 8h6"/>
+            </svg>
+            <h3>电路模块定制</h3>
+            <p>根据输入信号特性和输出接口要求，设计信号放大、解调输出等电路模块，适配现有测量系统。</p>
+          </div>
+          <div>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M6 27v-5a18 18 0 0 1 36 0v6m0 2c0 9-5 12-14 12"/>
+              <rect x="21" y="39" width="8" height="5" rx="2.5"/>
+              <path class="highlight" d="M6 22h8v13h-4a4 4 0 0 1-4-4zM42 22h-8v13h4a4 4 0 0 0 4-4z"/>
+            </svg>
+            <h3>技术咨询与支持</h3>
+            <p>测量结果异常时，从仪器设置、信号连接和使用环境入手，协助排查原因并提供调试建议。</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- service section -->
-<section id="work">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12">
-				<div class="section-title">
-					<strong>01</strong>
-					<h1 class="heading bold">相关服务</h1>
-					<hr>
-				</div>
-			</div>
-			<div class="col-lg-4 col-md-4 col-sm-4 wow fadeInUp" data-wow-delay="0.6s">
-				<i class="icon-chat medium-icon"></i>
-					<h3>技术支持</h3>
-					<hr>
-					<p>针对您在生产研究中遇到的问题，我们可以提供技术咨询与支持。</p>
-			</div>
-			<div class="col-lg-4 col-md-4 col-sm-4 wow fadeInUp" data-wow-delay="0.9s">
-				<i class="icon-mobile medium-icon"></i>
-					<h3>模块设计</h3>
-					<hr>
-					<p>我们可根据您的需求设计电路相关模块，如信号放大模块、解调输出模块等。</p>
-			</div>
-			<div class="col-lg-4 col-md-4 col-sm-4 wow fadeInUp" data-wow-delay="1s">
-				<i class="icon-laptop medium-icon"></i>
-					<h3>产品供应</h3>
-					<hr>
-					<p>我们提供精密电流源、锁相放大器等精密测量仪器，并在不断更新迭代产品。</p>
-			</div>
-		</div>
-	</div>
-</section>
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
+      <img class="building" src="images/about-img.jpg" width="1400" height="933" loading="lazy" alt="溢盈科技有限公司门头">
+      <div>
+        <span class="eyebrow" lang="en">About Yiying</span>
+        <h2 id="about-title">关于溢盈</h2>
+        <div class="tabs" role="tablist" aria-label="了解溢盈科技">
+          <button id="intro-tab" role="tab" aria-controls="design" aria-selected="true">公司简介</button>
+          <button id="vision-tab" role="tab" aria-controls="mobile" aria-selected="false" tabindex="-1">公司愿景</button>
+          <button id="culture-tab" role="tab" aria-controls="social" aria-selected="false" tabindex="-1">公司文化</button>
+        </div>
+        <div role="tabpanel" id="design" aria-labelledby="intro-tab" tabindex="0">
+          <p>溢盈科技有限公司专注于量子精密测量技术，为科研、工业检测和高端制造提供测量仪器与定制电路模块。</p>
+          <p>公司已实现精密电流源、锁相放大器的批量生产，产品还包括原子气室检测仪、频率计数器和延时脉冲信号发生器。</p>
+        </div>
+        <div role="tabpanel" id="mobile" aria-labelledby="vision-tab" tabindex="0">
+          <p>我们希望把实验室中的量子精密测量技术应用到更多生产和研究场景，推动精密仪器的国产化。</p>
+          <p>从尖端制造中的工业检测到科研中的微弱信号测量，我们也在关注量子测量技术在医疗诊断领域的应用前景。</p>
+        </div>
+        <div role="tabpanel" id="social" aria-labelledby="culture-tab" tabindex="0">
+          <p>在细微处极致，为未来而测量。</p>
+          <p>我们关注客户在实验和生产中遇到的具体问题，鼓励团队在电路设计、仪器调试与技术服务中分享经验，持续改进产品。</p>
+        </div>
+      </div>
+    </section>
 
-<!-- about section -->
-<section id="about">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12 text-center">
-				<div class="section-title">
-					<strong>02</strong>
-					<h1 class="heading bold">关于我们的公司</h1>
-					<hr>
-				</div>
-			</div>
-			<div class="col-md-6 col-sm-12">
-				<img src="images/about-img.jpg" class="img-responsive" alt="about img">
-			</div>
-			<div class="col-md-6 col-sm-12">
-				<h3 class="bold">溢盈科技有限公司</h3>
-				<h1 class="heading bold">以卓越品质铸就非凡，以臻善之志超越期待</h1>
-				<!-- Nav tabs -->
-				<ul class="nav nav-tabs" role="tablist">
-					<li class="active"><a href="#design" aria-controls="design" role="tab" data-toggle="tab">公司简介</a></li>
-					<li><a href="#mobile" aria-controls="mobile" role="tab" data-toggle="tab">公司愿景</a></li>
-					<li><a href="#social" aria-controls="social" role="tab" data-toggle="tab">公司文化</a></li>
-				</ul>
-				<!-- tab panes -->
-				<div class="tab-content">
-					<div role="tabpanel" class="tab-pane active" id="design">
-						<p>溢盈科技有限公司是前沿量子精密测量技术的开拓者。我们以原子级精度为核心，为工业检测、科研探索及高端制造提供颠覆性的测量解决方案。致力于将实验室的量子突破转化为产业驱动力，以极致精度赋能未来。</p>
-						<p>目前，公司已实现精密电流源、锁相放大器等高精度测量仪器的批量生产制造，同时公司产品线还覆盖频率计数器、延时脉冲信号发生器等多类高性能电子仪器，广泛服务于各类紧密测量应用场景。</p>
-					</div>
-					<div role="tabpanel" class="tab-pane" id="mobile">
-						<p>让量子精度重新定义产业标准。</p>
-						<ul class="icon-list-items">
-							<li class="icon-list-item">
-								<span class="icon-list-text">赋能尖端制造</span>
-							</li>
-							<li class="icon-list-item">
-								<span class="icon-list-text">加速科研突破</span>
-							</li>
-							<li class="icon-list-item">
-								<span class="icon-list-text">革新医疗诊断</span>
-							</li>
-							<li class="icon-list-item">
-								<span class="icon-list-text">引领国产替代</span>
-							</li>
-						</ul>
-					</div>
-					<div role="tabpanel" class="tab-pane" id="social">
-						<p>在细微处极致，为未来而测量。</p>
-						<ul class="icon-list-items">
-							<li class="icon-list-item">
-								<span class="icon-list-text">以创新为旋律，追求不断进步</span>
-							</li>
-							<li class="icon-list-item">
-								<span class="icon-list-text">以管理为基石，打造高效团队</span>
-							</li>
-							<li class="icon-list-item">
-								<span class="icon-list-text">以客户为中心，创造精准价值</span>
-							</li>
-							<li class="icon-list-item">
-								<span class="icon-list-text">以人才为根本，激发无限潜能</span>
-							</li>
-					</div>
+    <section class="wrap section gallery" id="portfolio" aria-labelledby="gallery-title">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" lang="en">Gallery</span>
+          <h2 id="gallery-title">溢盈印象</h2>
+        </div>
+        <div class="filters" role="group" aria-label="按图片类型筛选" data-list="photos">
+          <button aria-pressed="true" data-filter="all">全部</button>
+          <button aria-pressed="false" data-filter="company">公司</button>
+          <button aria-pressed="false" data-filter="current">电流源</button>
+          <button aria-pressed="false" data-filter="lockin">锁相放大器</button>
+        </div>
+      </div>
+      <div class="photos" id="photos">
+        <a href="images/portfolio-img3.jpg" data-type="company" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img3.jpg" alt="实验工作台"></a>
+        <a href="images/portfolio-img6.jpg" data-type="current" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img6.jpg" alt="精密电流源前面板"></a>
+        <a href="images/portfolio-img8.jpg" data-type="lockin" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img8.jpg" alt="锁相放大器信号接口"></a>
+        <a href="images/portfolio-img1.jpg" data-type="company" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img1.jpg" alt="办公环境"></a>
+        <a href="images/portfolio-img2.jpg" data-type="current" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img2.jpg" alt="电流源显示屏"></a>
+        <a href="images/portfolio-img7.jpg" data-type="lockin" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img7.jpg" alt="锁相放大器机箱与背板"></a>
+        <a href="images/portfolio-img5.jpg" data-type="company" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img5.jpg" alt="溢盈科技标识"></a>
+        <a href="images/portfolio-img9.jpg" data-type="current" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img9.jpg" alt="电流源背板接口"></a>
+        <a href="images/portfolio-img4.jpg" data-type="lockin" aria-haspopup="dialog"><img loading="lazy" src="images/portfolio-img4.jpg" alt="锁相放大器机箱侧面"></a>
+      </div>
+      <div class="browse">
+        <span class="position" aria-live="polite"></span>
+        <button aria-label="上一组图片"><svg class="icon reverse" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button aria-label="下一组图片"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <dialog id="lightbox" aria-label="浏览大图">
+        <button class="dismiss" aria-label="关闭大图"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        <img alt="">
+        <div class="browse">
+          <span class="caption" aria-live="polite"></span>
+          <button aria-label="上一张"><svg class="icon reverse" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button aria-label="下一张"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </dialog>
+    </section>
 
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
+    <section class="partners" id="cooperation" aria-labelledby="partner-title">
+      <div class="wrap section">
+        <span class="eyebrow" lang="en">Partners</span>
+        <h2 id="partner-title">合作伙伴</h2>
+        <div class="logos">
+          <figure><img src="images/logo1.png" alt="" loading="lazy" width="180" height="180"><figcaption>国仪量子<span>（合肥）</span><wbr>技术有限公司</figcaption></figure>
+          <figure><img src="images/logo2.png" alt="" loading="lazy" width="180" height="180"><figcaption>华东师范大学</figcaption></figure>
+          <figure><img src="images/logo3.png" alt="" loading="lazy" width="180" height="180"><figcaption>北京大学</figcaption></figure>
+          <figure><img src="images/logo4.png" alt="" loading="lazy" width="180" height="180"><figcaption>中国科学院<wbr>空天信息创新研究院</figcaption></figure>
+          <figure><img src="images/logo5.png" alt="" loading="lazy" width="180" height="180"><figcaption>中国科学院<wbr>高能物理研究所</figcaption></figure>
+          <figure><img src="images/logo6.png" alt="" loading="lazy" width="180" height="180"><figcaption>哈尔滨工业大学</figcaption></figure>
+        </div>
+      </div>
+    </section>
 
-<!-- product section -->
-<section id="product">
-	<div class="products-container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12 text-center">
-				<div class="section-title">
-					<strong>03</strong>
-					<h1 class="heading bold">我们的产品</h1>
-					<hr>
-				</div>
-			</div>
-		</div>
-		<div class="product-item">
-			<div class="col-md-6 col-sm-12">
-				<img src="images/YY-40.png" class="img-responsive" alt="YY-40">
-			</div>
-			<div class="product-details">
-				<h3>YY-40精密电流源</h3>
-				<div class="product-specs">
-					<ul class="icon-list-items">
-						<li class="icon-list-item">
-							<span class="icon-list-text">输出范围：±40mA</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">噪声：240pA/√Hz</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">电流漂移：＜10ppm/℃</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">分辨率：1μA</span>
-						</li>
-					</ul>
-					<div class="col-md-12 col-sm-12">
-						<a href="/instructions/YY-40电流源使用说明.pdf" download class="smoothScroll btn btn-danger">产品说明书（PDF 1.08MB）</a>
-						<a href=" https://www.bilibili.com/video/BV1583HzaEVm/?share_source=copy_web&vd_source=fd490660084789a719d39c30f3f187f8" target="_blank" class="smoothScroll btn btn-default">产品视频</a>
-					</div>
-	
-				</div>
-			</div>
-		</div>
-
-		<div class="product-item">
-			<div class="col-md-6 col-sm-12">
-				<img src="images/YY-1000.png" class="img-responsive" alt="YY-1000">
-			</div>
-			<div class="product-details">
-				<h3>YY-1000精密电流源</h3>
-				<div class="product-specs">
-					<ul class="icon-list-items">
-						<li class="icon-list-item">
-							<span class="icon-list-text">输出范围：0~1000mA</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">噪声：1nA/√Hz</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">电流漂移：＜25ppm/℃</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">分辨率：30μA</span>
-						</li>
-					</ul>
-					<div class="col-md-12 col-sm-12">
-						<a href="/instructions/YY-1000电流源使用说明.pdf" download class="smoothScroll btn btn-danger">产品说明书（PDF 883KB）</a>
-						<a href="https://www.bilibili.com/video/BV1e83HzaEAq/?share_source=copy_web&vd_source=fd490660084789a719d39c30f3f187f8" target="_blank" class="smoothScroll btn btn-default">产品视频</a>
-					</div>
-				</div>
-				
-			</div>
-		</div>
-
-		<div class="product-item">
-			<div class="col-md-6 col-sm-12">
-				<img src="images/lockin-amp.jpg" class="img-responsive" alt="lockin-amp">
-			</div>
-			<div class="product-details">
-				<h3>锁相放大器</h3>
-				<div class="product-specs">
-					<ul class="icon-list-items">
-						<li class="icon-list-item">
-							<span class="icon-list-text">24通道模拟输入，24bit</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">支持X/R、Y模拟输出</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">支持内外参考信号</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">电压范围：±1.3V</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">输入噪声：50nV/√Hz</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">带宽：96kHz</span>
-						</li>
-					</ul>
-					<div class="col-md-12 col-sm-12">
-						<a href="/instructions/LIA使用说明.pdf" download class="smoothScroll btn btn-danger">产品说明书（PDF 558KB）</a>
-					</div>
-				</div>
-				
-			</div>
-		</div>
-
-		<div class="product-item">
-			<div class="col-md-6 col-sm-12">
-				<img src="images/YY-AVD.jpg" class="img-responsive" alt="YY-AVD">
-			</div>
-			<div class="product-details">
-				<h3>原子气室检测仪</h3>
-				<div class="product-specs">
-					<ul class="icon-list-items">
-						<li class="icon-list-item">
-							<span class="icon-list-text">原子种类：钾、铷、铯</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">开机预热时间：小于5min</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">气室温控范围：40~100℃</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">单个气室检测时间：小于1min</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">加热模式：外部加热</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">接口类型：USB</span>
-						</li>
-						<li class="icon-list-item">
-							<span class="icon-list-text">软件支持：提供分析界面</span>
-						</li>
-					</ul>
-				</div>
-				
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- portfolio section -->
-<div id="portfolio">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12">
-				<div class="section-title">
-					<strong>05</strong>
-					<h1 class="heading bold">溢盈印象</h1>
-					<hr>
-				</div>
-				<!-- ISO section -->
-				<div class="iso-section">
-					<ul class="filter-wrapper clearfix">
-						<li><a href="#" data-filter="*" class="selected opc-main-bg">全部图片</a></li>
-						<li><a href="#" class="opc-main-bg" data-filter=".company">公司</a ></li>
-						<li><a href="#" class="opc-main-bg" data-filter=".current">电流源</a ></li>
-						<li><a href="#" class="opc-main-bg" data-filter=".lockin">锁相放大器</a ></li>
-					</ul>
-					<div class="iso-box-section wow fadeIn" data-wow-delay="0.9s">
-						<div class="iso-box-wrapper col4-iso-box">
-
-							<div class="iso-box company  col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img1.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img1.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box current col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img2.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img2.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box company col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img3.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img3.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box lockin col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img4.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img4.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box company col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img5.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img5.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box current col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img6.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img6.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box lockin col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img7.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img7.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box lockin col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img8.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img8.jpg" alt="portfolio img"></a >
-							</div>
-
-							<div class="iso-box current col-lg-4 col-md-4 col-sm-6">
-								<a href="images/portfolio-img9.jpg" data-lightbox-gallery="portfolio-gallery"><img src="images/portfolio-img9.jpg" alt="portfolio img"></a >
-							</div>
-
-						</div>
-					</div>
-
-				</div>
-			</div>
-		</div>
-	</div>
-</div>
-	
-
-<!-- cooperation section -->
-<section id="cooperation">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12 text-center">
-				<div class="section-title">
-					<strong>04</strong>
-					<h1 class="heading bold">合作伙伴</h1>
-					<hr>
-				</div>
-			</div>
-			<div class="col-md-4 col-sm-6">
-				<div class="cooperation-wrapper"> 
-            				<img src="images/logo1.png" alt="合作伙伴1" class="img-responsive">
-						<h4 class="partner-name">国仪量子（合肥）技术有限公司</h4>
-         	 		</div>
-			</div>
-			<div class="col-md-4 col-sm-6">
-          			<div class="cooperation-wrapper"> 
-            				<img src="images/logo2.png" alt="合作伙伴2" class="img-responsive">
-						<h4 class="partner-name">华东师范大学</h4>
-          			</div>
-			</div>
-			<div class="col-md-4 col-sm-6">
-          			<div class="cooperation-wrapper"> 
-        				<img src="images/logo3.png" alt="合作伙伴3" class="img-responsive">
-						<h4 class="partner-name">北京大学</h4>
-          			</div>
-			</div>
-			<div class="col-md-4 col-sm-6">
-          			<div class="cooperation-wrapper">
-            				<img src="images/logo4.png" alt="合作伙伴4" class="img-responsive">
-						<h4 class="partner-name">中国科学院空天信息创新研究院</h4>
-          			</div>
-			</div>
-			<div class="col-md-4 col-sm-6">
-          			<div class="cooperation-wrapper">
-            				<img src="images/logo5.png" alt="合作伙伴5" class="img-responsive">
-						<h4 class="partner-name">中国科学院高能物理研究所</h4>
-          			</div>
-			</div>
-			<div class="col-md-4 col-sm-6">
-          			<div class="cooperation-wrapper">
-            				<img src="images/logo6.png" alt="合作伙伴6" class="img-responsive">
-						<h4 class="partner-name">哈尔滨工业大学</h4>
-          			</div>
-        		</div>
-      		</div>
-    	</div>
-</section>
-
-<!-- contact section -->
-<section id="contact">
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12 text-center">
-				<div class="section-title">
-					<strong>05</strong>
-					<h1 class="heading bold">联系我们</h1>
-					<hr>
-				</div>
-			</div>
-			<div class="col-md-6 col-sm-12 contact-info">
-				<div class="col-md-12 col-sm-4">
-					<h3><i class="icon-map medium-icon wow bounceIn" data-wow-delay="0.6s"></i> 地址</h3>
-					<p>中国内蒙古自治区赤峰市元宝山区平庄银河广场文化大厦1号厅</p>
-				</div>
-				<div class="col-md-12 col-sm-4">
-					<h3><i class="icon-envelope medium-icon wow bounceIn" data-wow-delay="0.6s"></i> 邮箱</h3>
-					<p>yiyingtech@icloud.com</p>
-				</div>
-				<div class="col-md-12 col-sm-4">
-					<h3><i class="icon-phone medium-icon wow bounceIn" data-wow-delay="0.6s"></i> 电话</h3>
-					<p>+86 18047629600</p>
-				</div>
-			</div>
-			<div class="col-md-6 col-sm-12">
-				<form action="#" method="get" class="wow fadeInUp" data-wow-delay="0.6s">
-					<div class="col-md-6 col-sm-6">
-						<input type="text" class="form-control" placeholder="姓名*" name="name">
-					</div>
-					<div class="col-md-6 col-sm-6">
-						<input type="email" class="form-control" placeholder="邮箱*" name="email">
-					</div>
-					<div class="col-md-12 col-sm-12">
-						<textarea class="form-control" placeholder="留言*" rows="7" name="message"></textarea>
-					</div>
-					<div class="col-md-offset-4 col-md-8 col-sm-offset-4 col-sm-8">
-						<input type="submit" class="form-control" value="提交信息">
-					</div>
-				</form>
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- footer section -->
-<footer>
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12">
-				<p>Copyright © Digital Team HTML5 Template | Design: <a href="http://www.tooplate.com" target="_parent">Tooplate</a></p>
-				<hr>
-				<ul class="social-icon">
-					<li><a href="#" class="fa fa-facebook wow fadeIn" data-wow-delay="0.3s"></a></li>
-					<li><a href="#" class="fa fa-twitter wow fadeIn" data-wow-delay="0.6s"></a></li>
-					<li><a href="#" class="fa fa-dribbble wow fadeIn" data-wow-delay="0.9s"></a></li>
-					<li><a href="#" class="fa fa-behance wow fadeIn" data-wow-delay="0.9s"></a></li>
-					<li><a href="#" class="fa fa-tumblr wow fadeIn" data-wow-delay="0.9s"></a></li>
-				</ul>
-			</div>
-		</div>
-	</div>
-</footer>
-
-<script src="js/jquery.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/smoothscroll.js"></script>
-<script src="js/isotope.js"></script>
-<script src="js/imagesloaded.min.js"></script>
-<script src="js/nivo-lightbox.min.js"></script>
-<script src="js/jquery.backstretch.min.js"></script>
-<script src="js/wow.min.js"></script>
-<script src="js/custom.js"></script>
-	
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap section contact-grid">
+        <div>
+          <span class="eyebrow" lang="en">Contact us</span>
+          <h2 id="contact-title">联系我们</h2>
+          <p>如需产品选型、模块定制或技术支持，欢迎联系溢盈科技。</p>
+        </div>
+        <address>
+          <div><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><a href="tel:+8618047629600">+86 180 4762 9600</a></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><a id="email" href="mailto:yiyingtech@icloud.com">yiyingtech@icloud.com</a>
+            <button class="copy" aria-label="复制邮箱地址" title="复制邮箱地址"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+            <span class="feedback" role="status"></span>
+          </div>
+          <div><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span>中国内蒙古自治区赤峰市元宝山区平庄银河广场文化大厦1号厅</span></div>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <span>© <span id="year"></span> 溢盈科技有限公司 <span lang="en">Yiying Technologies GmbH</span></span>
+      <a href="#home">返回顶部<svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>
